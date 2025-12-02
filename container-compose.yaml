@@ -1,0 +1,10 @@
+services:
+  cron-app:
+    container_name: crontainer
+    image: localhost/crontainer:latest
+    networks:
+      - default_net
+
+networks:
+  default_net:
+    driver: bridge
